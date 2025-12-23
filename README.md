@@ -35,4 +35,6 @@ Android implementation of a loan calculator screen using **Kotlin + Jetpack Comp
 
 The main screen (`MainActivity`) directly opens the **Loan Calculator** UI.
 
+[Screen_recording_20251223_122719.webm](https://github.com/user-attachments/assets/07c7833b-778e-48c0-b4f1-1223cc0f7384)
+[Screen_recording_20251223_122651.webm](https://github.com/user-attachments/assets/6b7ae782-ca9d-4949-aa08-fb3e4567b29f)
 
